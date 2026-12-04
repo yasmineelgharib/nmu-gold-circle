@@ -1,0 +1,16 @@
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\bin\Debug\net8.0-windows\SmartGameyaWinForms.exe
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\bin\Debug\net8.0-windows\SmartGameyaWinForms.deps.json
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\bin\Debug\net8.0-windows\SmartGameyaWinForms.runtimeconfig.json
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\bin\Debug\net8.0-windows\SmartGameyaWinForms.runtimeconfig.dev.json
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\bin\Debug\net8.0-windows\SmartGameyaWinForms.dll
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\bin\Debug\net8.0-windows\SmartGameyaWinForms.pdb
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\obj\Debug\net8.0-windows\SmartGameyaWinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\obj\Debug\net8.0-windows\SmartGameyaWinForms.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\obj\Debug\net8.0-windows\SmartGameyaWinForms.AssemblyInfo.cs
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\obj\Debug\net8.0-windows\SmartGameyaWinForms.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\obj\Debug\net8.0-windows\SmartGameyaWinForms.dll
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\obj\Debug\net8.0-windows\refint\SmartGameyaWinForms.dll
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\obj\Debug\net8.0-windows\SmartGameyaWinForms.pdb
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\obj\Debug\net8.0-windows\SmartGameyaWinForms.genruntimeconfig.cache
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\obj\Debug\net8.0-windows\ref\SmartGameyaWinForms.dll
+C:\Users\HP\Desktop\NMU_GOLD_CIRCLE_WinForms\SmartGameyaWinForms\obj\Debug\net8.0-windows\SmartGam.3EDA349D.Up2Date
